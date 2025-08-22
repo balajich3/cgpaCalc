@@ -1,0 +1,169 @@
+/* General Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f7f6f3; /* Light, subtle, attractive background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 700px; /* Increased size */
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2d3436;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #dcdde1;
+  margin: 0 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.tab-btn.active {
+  background: #6c5ce7;
+  color: #fff;
+}
+
+/* Tab content */
+.tab {
+  display: none;
+}
+
+.active-tab {
+  display: block;
+}
+
+/* Form */
+.form .input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+input.subject {
+  flex: 2;
+}
+
+input.credit, input.grade {
+  flex: 1;
+  min-width: 60px;
+}
+
+input, .sem-row input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #dcdde1;
+  outline: none;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Remove number input spinners */
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+input:focus {
+  border-color: #6c5ce7;
+}
+
+.remove-btn {
+  flex: 0 0 35px;
+  background: #e17055;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Buttons */
+.buttons, .sem-row + button {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+#calculate, #calculate-sem {
+  background: #00b894;
+  color: #fff;
+}
+
+#calculate:hover, #calculate-sem:hover {
+  background: #019875;
+}
+
+#reset {
+  background: #e17055;
+  color: #fff;
+}
+
+#reset:hover {
+  background: #d35400;
+}
+
+/* Result */
+#result, #sem-result {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #2d3436;
+}
+
+/* Semester Row */
+.sem-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.sem-row input {
+  width: 70px; /* slightly bigger input */
+}

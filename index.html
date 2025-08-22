@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>CGPA Calculator</h1>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="subjects-tab">By Subjects</button>
+      <button class="tab-btn" data-tab="sem-tab">By Semester SGPA</button>
+    </div>
+
+    <!-- Method 1: Subjects -->
+    <div id="subjects-tab" class="tab active-tab">
+      <div class="form">
+        <div class="input-row">
+          <input type="text" placeholder="Subject Name" class="subject">
+          <input type="number" placeholder="Credit" class="credit" step="0.01">
+          <input type="number" placeholder="Grade" class="grade" step="0.01">
+          <button class="remove-btn">✕</button>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="add-subject">Add Subject</button>
+        <button id="calculate">Calculate CGPA</button>
+        <button id="reset">Reset</button>
+      </div>
+
+      <div id="result">
+        Your CGPA: <span id="cgpa">0.00</span>
+      </div>
+    </div>
+
+    <!-- Method 2: Semester SGPA -->
+    <div id="sem-tab" class="tab">
+      <p>Enter your SGPA for each semester (up to 8):</p>
+      <div class="sem-row">
+        <input type="number" placeholder="Sem 1" class="sem" step="0.01">
+        <input type="number" placeholder="Sem 2" class="sem" step="0.01">
+        <input type="number" placeholder="Sem 3" class="sem" step="0.01">
+        <input type="number" placeholder="Sem 4" class="sem" step="0.01">
+        <input type="number" placeholder="Sem 5" class="sem" step="0.01">
+        <input type="number" placeholder="Sem 6" class="sem" step="0.01">
+        <input type="number" placeholder="Sem 7" class="sem" step="0.01">
+        <input type="number" placeholder="Sem 8" class="sem" step="0.01">
+      </div>
+      <button id="calculate-sem">Calculate CGPA</button>
+
+      <div id="sem-result">
+        Your CGPA till this semester: <span id="sem-cgpa">0.00</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
